@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المنتجات | Aqaba PC - العقبة</title>
+  <meta name="description" content="تصفح جميع منتجات Aqaba PC - لابتوبات، أجهزة مكتبية، شاشات، اكسسوارات بأسعار مميزة في العقبة.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff6b00'/><text x='50' y='68' text-anchor='middle' fill='white' font-size='50' font-weight='bold'>PC</text></svg>">
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader">
+    <div class="preloader-spinner"></div>
+    <span class="preloader-logo">Aqaba PC</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">PC</div>
+        <span class="logo-text">Aqaba <span>PC</span></span>
+      </a>
+
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="index.html#services">خدماتنا</a></li>
+          <li><a href="products.html" class="active">المنتجات</a></li>
+          <li><a href="index.html#reviews">آراء العملاء</a></li>
+          <li><a href="index.html#contact">تواصل معنا</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="cart-btn" onclick="AqabaPC.cart.toggle()">
+            &#128722;
+            <span class="cart-badge">0</span>
+          </button>
+          <a href="https://wa.me/962781657324" target="_blank" class="whatsapp-btn">
+            &#128172; واتساب
+          </a>
+        </div>
+      </nav>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav-overlay"></div>
+  <nav class="mobile-nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="index.html#services">خدماتنا</a>
+    <a href="products.html" class="active">المنتجات</a>
+    <a href="index.html#reviews">آراء العملاء</a>
+    <a href="index.html#contact">تواصل معنا</a>
+  </nav>
+
+  <!-- CART POPUP -->
+  <div class="cart-popup" id="cartPopup">
+    <div class="cart-overlay" onclick="AqabaPC.cart.toggle(false)"></div>
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h3>&#128722; سلة المشتريات</h3>
+        <button class="cart-close" onclick="AqabaPC.cart.toggle(false)">&#10005;</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>المجموع</span>
+          <span class="total-price" id="cartTotal">0 د.أ</span>
+        </div>
+        <button class="checkout-btn" onclick="AqabaPC.cart.checkout()">تأكيد الطلب عبر الواتساب</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container">
+      <h1>جميع المنتجات</h1>
+      <p>اكتشف تشكيلتنا الكاملة من الحواسيب واللابتوبات والاكسسوارات</p>
+      <div class="search-box">
+        <input type="text" id="productSearch" placeholder="ابحث عن منتج...">
+        <span class="search-icon">&#128269;</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCTS PAGE -->
+  <section class="products-page">
+    <div class="container">
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-category="الكل">الكل</button>
+        <button class="filter-btn" data-category="لابتوبات">لابتوبات</button>
+        <button class="filter-btn" data-category="أجهزة مكتبية">أجهزة مكتبية</button>
+        <button class="filter-btn" data-category="شاشات">شاشات</button>
+        <button class="filter-btn" data-category="اكسسوارات">اكسسوارات</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">PC</div>
+            <span class="logo-text">Aqaba <span>PC</span></span>
+          </a>
+          <p>شريكك الموثوق في عالم الحواسيب والتكنولوجيا في العقبة. نقدم أفضل المنتجات والخدمات بأسعار منافسة وجودة عالية.</p>
+          <div class="social-links">
+            <a href="https://web.facebook.com/aqaba.pc/" target="_blank" title="فيسبوك">&#102;</a>
+            <a href="https://www.instagram.com/aqabapc/" target="_blank" title="إنستغرام">&#9673;</a>
+            <a href="https://wa.me/962781657324" target="_blank" title="واتساب">&#128172;</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="index.html#services">خدماتنا</a></li>
+            <li><a href="products.html">المنتجات</a></li>
+            <li><a href="index.html#reviews">آراء العملاء</a></li>
+            <li><a href="index.html#contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>خدماتنا</h4>
+          <ul>
+            <li><a href="index.html#services">صيانة الحواسيب</a></li>
+            <li><a href="index.html#services">بيع اللابتوبات</a></li>
+            <li><a href="index.html#services">اكسسوارات</a></li>
+            <li><a href="index.html#services">تجميع أنظمة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li>&#128222; +962 78 165 7324</li>
+            <li>&#128231; info@aqabapc.jo</li>
+            <li>&#128205; شارع الملك عبدالله، العقبة</li>
+            <li>&#128336; السبت-الخميس: 9ص - 10م</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aqaba PC. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/962781657324" target="_blank" class="whatsapp-float" title="تواصل معنا عبر الواتساب">
+    &#128172;
+  </a>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" title="العودة للأعلى">&#8593;</button>
+
+  <!-- SCRIPTS -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.AqabaPC && AqabaPC.productsPage) {
+        AqabaPC.productsPage.init();
+      }
+    });
+  </script>
+</body>
+</html>
